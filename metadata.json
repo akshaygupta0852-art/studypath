@@ -1,0 +1,6 @@
+{
+  "name": "CourseGraph",
+  "description": "Curriculum-locked adaptive roadmaps, diagnostic quizzes, micro-lessons, and exam/DSA readiness tracking for regional engineering students and faculty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
